@@ -322,6 +322,7 @@ body{overflow-x:hidden}
 .portfolio-index{font:700 10px "Space Mono",monospace;letter-spacing:.12em;color:var(--muted);padding:5px 5px 0}
 .portfolio-art{height:245px;border-radius:16px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:22px}
 .portfolio-art i{font:900 clamp(28px,3.5vw,46px)/.88 Manrope,sans-serif;letter-spacing:-.08em;font-style:normal;position:relative;z-index:1}
+.portfolio-symbol{position:absolute;right:14px;top:14px;width:42px;height:42px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font:700 21px Manrope,sans-serif;opacity:.82;z-index:2}
 .portfolio-art b{position:absolute;left:15px;bottom:13px;font:700 9px "Space Mono",monospace;letter-spacing:.08em}
 .portfolio-art--brand{background:#d8ed23;color:#1b1c16}.portfolio-art--brand i{font-size:84px;letter-spacing:-.1em}.portfolio-art--brand b{right:15px;left:auto;text-align:right}
 .portfolio-art--digital{background:#171813;color:#f8f7f1;justify-content:flex-start;align-items:flex-start}.portfolio-art--digital i{font-size:45px}.portfolio-art--digital b{color:#d8ed23}
@@ -390,19 +391,19 @@ window.MCL_FEES = Object.freeze({
   </div>
   <div class="portfolio-rail" aria-label="Portfolio categories">
    <a class="portfolio-slide portfolio-slide--brand" href="/portfolio.html">
-    <span class="portfolio-index">01 / BRAND</span><span class="portfolio-art portfolio-art--brand" aria-hidden="true"><i>MC</i><b>IDENTITY<br>IN MOTION</b></span><span class="portfolio-meta"><span><strong>Brand identity</strong><small>Strategy · Visual systems · Identity</small></span><span class="portfolio-arrow">↗</span></span>
+    <span class="portfolio-index">01 / BRAND</span><span class="portfolio-art portfolio-art--brand" aria-hidden="true"><span class="portfolio-symbol">✳</span><i>MC</i><b>IDENTITY<br>IN MOTION</b></span><span class="portfolio-meta"><span><strong>Brand identity</strong><small>Strategy · Visual systems · Identity</small></span><span class="portfolio-arrow">↗</span></span>
    </a>
    <a class="portfolio-slide portfolio-slide--digital" href="/portfolio.html">
-    <span class="portfolio-index">02 / DIGITAL</span><span class="portfolio-art portfolio-art--digital" aria-hidden="true"><i>BUILD<br>BETTER.</i><b>01—04</b></span><span class="portfolio-meta"><span><strong>Websites & digital experiences</strong><small>Web design · Development · Applications</small></span><span class="portfolio-arrow">↗</span></span>
+    <span class="portfolio-index">02 / DIGITAL</span><span class="portfolio-art portfolio-art--digital" aria-hidden="true"><span class="portfolio-symbol">⌘</span><i>BUILD<br>BETTER.</i><b>01—04</b></span><span class="portfolio-meta"><span><strong>Websites & digital experiences</strong><small>Web design · Development · Applications</small></span><span class="portfolio-arrow">↗</span></span>
    </a>
    <a class="portfolio-slide portfolio-slide--product" href="/portfolio.html">
-    <span class="portfolio-index">03 / PRODUCT</span><span class="portfolio-art portfolio-art--product" aria-hidden="true"><i>FORM<br>MEETS<br>FUNCTION.</i><b>OBJECT / 03</b></span><span class="portfolio-meta"><span><strong>Product & packaging</strong><small>Concept · Packaging · Product design</small></span><span class="portfolio-arrow">↗</span></span>
+    <span class="portfolio-index">03 / PRODUCT</span><span class="portfolio-art portfolio-art--product" aria-hidden="true"><span class="portfolio-symbol">◇</span><i>FORM<br>MEETS<br>FUNCTION.</i><b>OBJECT / 03</b></span><span class="portfolio-meta"><span><strong>Product & packaging</strong><small>Concept · Packaging · Product design</small></span><span class="portfolio-arrow">↗</span></span>
    </a>
    <a class="portfolio-slide portfolio-slide--space" href="/portfolio.html">
-    <span class="portfolio-index">04 / SPACES</span><span class="portfolio-art portfolio-art--space" aria-hidden="true"><i>SPACE<br>TO FEEL.</i><b>EXPERIENCE</b></span><span class="portfolio-meta"><span><strong>Spaces & production</strong><small>Interiors · Experiences · Film production</small></span><span class="portfolio-arrow">↗</span></span>
+    <span class="portfolio-index">04 / SPACES</span><span class="portfolio-art portfolio-art--space" aria-hidden="true"><span class="portfolio-symbol">⌂</span><i>SPACE<br>TO FEEL.</i><b>EXPERIENCE</b></span><span class="portfolio-meta"><span><strong>Spaces & production</strong><small>Interiors · Experiences · Film production</small></span><span class="portfolio-arrow">↗</span></span>
    </a>
    <a class="portfolio-slide portfolio-slide--growth" href="/portfolio.html">
-    <span class="portfolio-index">05 / GROWTH</span><span class="portfolio-art portfolio-art--growth" aria-hidden="true"><i>MAKE<br>IT MOVE.</i><b>GROWTH SYSTEMS</b></span><span class="portfolio-meta"><span><strong>Marketing & growth</strong><small>Campaigns · Performance · CRM</small></span><span class="portfolio-arrow">↗</span></span>
+    <span class="portfolio-index">05 / GROWTH</span><span class="portfolio-art portfolio-art--growth" aria-hidden="true"><span class="portfolio-symbol">↗</span><i>MAKE<br>IT MOVE.</i><b>GROWTH SYSTEMS</b></span><span class="portfolio-meta"><span><strong>Marketing & growth</strong><small>Campaigns · Performance · CRM</small></span><span class="portfolio-arrow">↗</span></span>
    </a>
   </div>
   <div class="portfolio-controls"><span>Swipe to explore the work</span><div><button type="button" id="portfolioPrev" aria-label="Previous portfolio slide">←</button><button type="button" id="portfolioNext" aria-label="Next portfolio slide">→</button></div></div>
